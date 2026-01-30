@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login Form</title>
+
+    <style>
+      body {
+        background-color: #0f0f0f;
+        font-family: Arial, sans-serif;
+        color: #ffffff;
+      }
+
+      h1 {
+        text-align: center;
+        color: #b0b0b0;
+      }
+
+      table {
+        background-color: #1c1c1c;
+        border-collapse: collapse;
+        margin: 30px auto;
+        padding: 20px;
+        width: 50%;
+        box-shadow: 0 0 15px rgba(0, 0, 0, 0.8);
+        border-radius: 8px;
+      }
+
+      td {
+        padding: 10px;
+        color: #dddddd;
+      }
+
+      input,
+      select {
+        width: 95%;
+        padding: 8px;
+        background-color: #2a2a2a;
+        border: 1px solid #444;
+        color: #ffffff;
+        border-radius: 4px;
+      }
+
+      input::placeholder {
+        color: #aaaaaa;
+      }
+
+      input[type="radio"] {
+        width: auto;
+        margin-right: 5px;
+      }
+
+      .buttons {
+        text-align: center;
+      }
+
+      button {
+        padding: 8px 18px;
+        margin: 5px;
+        background-color: #000000;
+        color: #ffffff;
+        border: 1px solid #555;
+        border-radius: 4px;
+        cursor: pointer;
+      }
+
+      button:hover {
+        background-color: #ffffff;
+        color: #000000;
+        transition: 0.3s;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>Sign in</h1>
+
+    <!-- FORM START -->
+    <form>
+      <table>
+        <tr>
+          <td>Name</td>
+          <td><input type="text" placeholder="Enter your name" required /></td>
+        </tr>
+
+        <tr>
+          <td>Email</td>
+          <td>
+            <input type="email" placeholder="Enter your email" required />
+          </td>
+        </tr>
+
+        <tr>
+          <td>Create Password</td>
+          <td><input type="password" required /></td>
+        </tr>
+
+        <tr>
+          <td>Confirm Password</td>
+          <td><input type="password" required /></td>
+        </tr>
+
+        <tr>
+          <td>Mobile Number</td>
+          <td>
+            <input
+              type="tel"
+              value="+91  "
+              pattern="\+91 [0-9]{10}"
+              placeholder="Enter your mobile number"
+              required
+            />
+          </td>
+        </tr>
+
+        <tr>
+          <td>Gender</td>
+          <td>
+            <input type="radio" name="Gender" required /> Male
+            <input type="radio" name="Gender" required /> Female
+          </td>
+        </tr>
+
+        <tr>
+          <td>Date of Birth</td>
+          <td><input type="date" required /></td>
+        </tr>
+
+        <tr>
+          <td>Select Country</td>
+          <td>
+            <select required>
+              <option value="">--Select--</option>
+              <option>INDIA</option>
+              <option>USA</option>
+              <option>UK</option>
+              <option>RUSSIA</option>
+              <option>UAE</option>
+              <option>JAPAN</option>
+              <option>CHINA</option>
+              <option>SOUTH KOREA</option>
+              <option>BRAZIL</option>
+              <option>AFRICA</option>
+              <option>OTHERS</option>
+            </select>
+          </td>
+        </tr>
+
+        <tr>
+          <td>Upload Photo</td>
+          <td><input type="file" required /></td>
+        </tr>
+
+        <tr>
+          <td colspan="2" class="buttons">
+            <button type="reset">Reset</button>
+            <button type="submit">Submit</button>
+          </td>
+        </tr>
+      </table>
+    </form>
+    <!-- FORM END -->
+  </body>
+</html>
